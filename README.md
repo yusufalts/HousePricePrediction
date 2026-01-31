@@ -1,2 +1,3 @@
-House Price Prediction 
-machine learning project for house price prediction.
+A person wants to buy a house but does not know how much it will cost according to the characteristics of his dream house. In this study, we will evaluate the factors that affect the price of this person's dream house and the impact of these factors on the price of the house and try to predict the price of the house.
+Dataset Story
+The dataset used in this project is the "House Prices: Advanced Regression Techniques" competition dataset from Kaggle. The dataset contains 79 features (attributes) describing almost every aspect of housing in Ames, Iowa. The dataset is split into a training set and a test set containing 1,460 and 1,459 observations respectively.
